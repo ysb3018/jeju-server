@@ -1,117 +1,18 @@
 {
-  "updatedAt": "2026-12-17T18:35:44+09:00",
+  "updatedAt": "2026-12-18T22:38:14+09:00",
   "shortTerm": {
-    "baseTime": "202612171700",
+    "baseTime": "202612182000",
     "days": [
       {
-        "date": "2026-12-17",
-        "minTemp": 8.0,
-        "maxTemp": 9.0,
-        "rainProbability": 20,
-        "hours": [
-          {
-            "time": "1800",
-            "temp": "9",
-            "windSpeed": "6",
-            "windDirection": "338",
-            "rainProbability": "20",
-            "sky": "3",
-            "precipitationType": "0",
-            "rainAmount": "강수없음"
-          },
-          {
-            "time": "2100",
-            "temp": "8",
-            "windSpeed": "5.3",
-            "windDirection": "0",
-            "rainProbability": "0",
-            "sky": "1",
-            "precipitationType": "0",
-            "rainAmount": "강수없음"
-          }
-        ],
-        "source": "KMA 단기예보 · 한림읍 nx=48 ny=36"
-      },
-      {
         "date": "2026-12-18",
-        "minTemp": 7.0,
-        "maxTemp": 11.0,
+        "minTemp": 8.0,
+        "maxTemp": 8.0,
         "rainProbability": 30,
         "hours": [
           {
-            "time": "0000",
-            "temp": "8",
-            "windSpeed": "4.3",
-            "windDirection": "356",
-            "rainProbability": "0",
-            "sky": "1",
-            "precipitationType": "0",
-            "rainAmount": "강수없음"
-          },
-          {
-            "time": "0300",
-            "temp": "8",
-            "windSpeed": "4",
-            "windDirection": "1",
-            "rainProbability": "20",
-            "sky": "3",
-            "precipitationType": "0",
-            "rainAmount": "강수없음"
-          },
-          {
-            "time": "0600",
-            "temp": "8",
-            "windSpeed": "5.5",
-            "windDirection": "16",
-            "rainProbability": "20",
-            "sky": "3",
-            "precipitationType": "0",
-            "rainAmount": "강수없음"
-          },
-          {
-            "time": "0900",
-            "temp": "9",
-            "windSpeed": "5",
-            "windDirection": "23",
-            "rainProbability": "30",
-            "sky": "4",
-            "precipitationType": "0",
-            "rainAmount": "강수없음"
-          },
-          {
-            "time": "1200",
-            "temp": "10",
-            "windSpeed": "5.1",
-            "windDirection": "3",
-            "rainProbability": "30",
-            "sky": "4",
-            "precipitationType": "0",
-            "rainAmount": "강수없음"
-          },
-          {
-            "time": "1500",
-            "temp": "10",
-            "windSpeed": "6.1",
-            "windDirection": "3",
-            "rainProbability": "0",
-            "sky": "1",
-            "precipitationType": "0",
-            "rainAmount": "강수없음"
-          },
-          {
-            "time": "1800",
-            "temp": "9",
-            "windSpeed": "5.7",
-            "windDirection": "13",
-            "rainProbability": "20",
-            "sky": "3",
-            "precipitationType": "0",
-            "rainAmount": "강수없음"
-          },
-          {
             "time": "2100",
             "temp": "8",
-            "windSpeed": "6.9",
+            "windSpeed": "6.8",
             "windDirection": "19",
             "rainProbability": "30",
             "sky": "4",
@@ -123,15 +24,15 @@
       },
       {
         "date": "2026-12-19",
-        "minTemp": 4.0,
-        "maxTemp": 7.0,
+        "minTemp": 5.0,
+        "maxTemp": 8.0,
         "rainProbability": 60,
         "hours": [
           {
             "time": "0000",
-            "temp": "7",
-            "windSpeed": "6.8",
-            "windDirection": "24",
+            "temp": "8",
+            "windSpeed": "7.4",
+            "windDirection": "22",
             "rainProbability": "30",
             "sky": "4",
             "precipitationType": "0",
@@ -140,8 +41,8 @@
           {
             "time": "0300",
             "temp": "7",
-            "windSpeed": "7.2",
-            "windDirection": "24",
+            "windSpeed": "7.3",
+            "windDirection": "28",
             "rainProbability": "30",
             "sky": "4",
             "precipitationType": "0",
@@ -149,9 +50,9 @@
           },
           {
             "time": "0600",
-            "temp": "6",
-            "windSpeed": "8.1",
-            "windDirection": "26",
+            "temp": "7",
+            "windSpeed": "7.6",
+            "windDirection": "24",
             "rainProbability": "30",
             "sky": "4",
             "precipitationType": "0",
@@ -159,9 +60,9 @@
           },
           {
             "time": "0900",
-            "temp": "6",
-            "windSpeed": "8.6",
-            "windDirection": "26",
+            "temp": "7",
+            "windSpeed": "7.8",
+            "windDirection": "23",
             "rainProbability": "30",
             "sky": "4",
             "precipitationType": "0",
@@ -170,8 +71,8 @@
           {
             "time": "1200",
             "temp": "7",
-            "windSpeed": "9.6",
-            "windDirection": "27",
+            "windSpeed": "8.2",
+            "windDirection": "16",
             "rainProbability": "20",
             "sky": "3",
             "precipitationType": "0",
@@ -180,8 +81,8 @@
           {
             "time": "1500",
             "temp": "7",
-            "windSpeed": "8.8",
-            "windDirection": "25",
+            "windSpeed": "8.4",
+            "windDirection": "14",
             "rainProbability": "30",
             "sky": "4",
             "precipitationType": "0",
@@ -189,23 +90,23 @@
           },
           {
             "time": "1800",
-            "temp": "6",
-            "windSpeed": "8.8",
-            "windDirection": "25",
-            "rainProbability": "60",
+            "temp": "7",
+            "windSpeed": "9.7",
+            "windDirection": "20",
+            "rainProbability": "30",
             "sky": "4",
-            "precipitationType": "1",
-            "rainAmount": "1mm 미만"
+            "precipitationType": "0",
+            "rainAmount": "강수없음"
           },
           {
             "time": "2100",
-            "temp": "5",
-            "windSpeed": "6.9",
-            "windDirection": "31",
-            "rainProbability": "60",
+            "temp": "6",
+            "windSpeed": "8.5",
+            "windDirection": "26",
+            "rainProbability": "30",
             "sky": "4",
-            "precipitationType": "1",
-            "rainAmount": "1.0mm"
+            "precipitationType": "0",
+            "rainAmount": "강수없음"
           }
         ],
         "source": "KMA 단기예보 · 한림읍 nx=48 ny=36"
@@ -218,9 +119,9 @@
         "hours": [
           {
             "time": "0000",
-            "temp": "4",
-            "windSpeed": "8.3",
-            "windDirection": "29",
+            "temp": "5",
+            "windSpeed": "9.1",
+            "windDirection": "24",
             "rainProbability": "60",
             "sky": "4",
             "precipitationType": "1",
@@ -228,73 +129,73 @@
           },
           {
             "time": "0300",
-            "temp": "4",
-            "windSpeed": "10.6",
-            "windDirection": "34",
+            "temp": "5",
+            "windSpeed": "8.1",
+            "windDirection": "22",
             "rainProbability": "60",
             "sky": "4",
             "precipitationType": "1",
-            "rainAmount": "0.5"
+            "rainAmount": "1mm 미만"
           },
           {
             "time": "0600",
             "temp": "4",
-            "windSpeed": "9.3",
-            "windDirection": "24",
+            "windSpeed": "7.4",
+            "windDirection": "26",
             "rainProbability": "60",
             "sky": "4",
             "precipitationType": "1",
-            "rainAmount": "1.6"
+            "rainAmount": "2.0mm"
           },
           {
             "time": "0900",
             "temp": "5",
-            "windSpeed": "9.1",
-            "windDirection": "32",
+            "windSpeed": "6.8",
+            "windDirection": "31",
             "rainProbability": "60",
             "sky": "4",
             "precipitationType": "1",
-            "rainAmount": "1.1"
+            "rainAmount": "1.0mm"
           },
           {
             "time": "1200",
             "temp": "6",
-            "windSpeed": "8.7",
-            "windDirection": "19",
+            "windSpeed": "6.5",
+            "windDirection": "7",
             "rainProbability": "60",
             "sky": "4",
             "precipitationType": "1",
-            "rainAmount": "0.5"
+            "rainAmount": "1mm 미만"
           },
           {
             "time": "1500",
             "temp": "7",
-            "windSpeed": "8.1",
-            "windDirection": "4",
+            "windSpeed": "6.5",
+            "windDirection": "9",
             "rainProbability": "60",
             "sky": "4",
             "precipitationType": "1",
-            "rainAmount": "0.1"
+            "rainAmount": "1mm 미만"
           },
           {
             "time": "1800",
-            "temp": "7",
-            "windSpeed": "7.3",
-            "windDirection": "355",
+            "temp": "6",
+            "windSpeed": "6.5",
+            "windDirection": "351",
             "rainProbability": "60",
             "sky": "4",
             "precipitationType": "1",
-            "rainAmount": "0.1"
+            "rainAmount": "1mm 미만"
           },
           {
             "time": "2100",
-            "temp": "7",
-            "windSpeed": "6.5",
-            "windDirection": "355",
+            "temp": "6",
+            "windSpeed": "7.4",
+            "windDirection": "5",
             "rainProbability": "60",
             "sky": "4",
             "precipitationType": "1",
-            "rainAmount": "0.1"
+            "rainAmount": "1mm 미만"
           }
         ],
         "source": "KMA 단기예보 · 한림읍 nx=48 ny=36"
@@ -302,56 +203,175 @@
       {
         "date": "2026-12-21",
         "minTemp": 6.0,
-        "maxTemp": 7.0,
-        "rainProbability": 60,
+        "maxTemp": 8.0,
+        "rainProbability": 30,
         "hours": [
           {
             "time": "0000",
             "temp": "6",
-            "windSpeed": "6",
-            "windDirection": "357",
+            "windSpeed": "7",
+            "windDirection": "355",
+            "rainProbability": "30",
+            "sky": "4",
+            "precipitationType": "0",
+            "rainAmount": "강수없음"
+          },
+          {
+            "time": "0300",
+            "temp": "6",
+            "windSpeed": "8",
+            "windDirection": "354",
             "rainProbability": "30",
             "sky": "4",
             "precipitationType": "0",
             "rainAmount": "0"
           },
           {
-            "time": "0300",
-            "temp": "6",
-            "windSpeed": "2",
-            "windDirection": "1",
-            "rainProbability": "60",
-            "sky": "4",
-            "precipitationType": "1",
-            "rainAmount": "1"
-          },
-          {
             "time": "0600",
             "temp": "6",
-            "windSpeed": "2",
-            "windDirection": "19",
-            "rainProbability": "60",
+            "windSpeed": "9.3",
+            "windDirection": "12",
+            "rainProbability": "30",
             "sky": "4",
-            "precipitationType": "1",
-            "rainAmount": "1"
+            "precipitationType": "0",
+            "rainAmount": "0"
           },
           {
             "time": "0900",
             "temp": "6",
-            "windSpeed": "2",
-            "windDirection": "22",
-            "rainProbability": "60",
+            "windSpeed": "10.3",
+            "windDirection": "23",
+            "rainProbability": "30",
             "sky": "4",
-            "precipitationType": "1",
-            "rainAmount": "1"
+            "precipitationType": "0",
+            "rainAmount": "0"
           },
           {
             "time": "1200",
             "temp": "7",
+            "windSpeed": "7.4",
+            "windDirection": "20",
+            "rainProbability": "20",
+            "sky": "3",
+            "precipitationType": "0",
+            "rainAmount": "0"
+          },
+          {
+            "time": "1500",
+            "temp": "8",
+            "windSpeed": "6.9",
+            "windDirection": "17",
+            "rainProbability": "20",
+            "sky": "3",
+            "precipitationType": "0",
+            "rainAmount": "0"
+          },
+          {
+            "time": "1800",
+            "temp": "7",
+            "windSpeed": "6.5",
+            "windDirection": "9",
+            "rainProbability": "20",
+            "sky": "3",
+            "precipitationType": "0",
+            "rainAmount": "0"
+          },
+          {
+            "time": "2100",
+            "temp": "6",
+            "windSpeed": "6.6",
+            "windDirection": "10",
+            "rainProbability": "20",
+            "sky": "3",
+            "precipitationType": "0",
+            "rainAmount": "0"
+          }
+        ],
+        "source": "KMA 단기예보 · 한림읍 nx=48 ny=36"
+      },
+      {
+        "date": "2026-12-22",
+        "minTemp": 5.0,
+        "maxTemp": 9.0,
+        "rainProbability": 20,
+        "hours": [
+          {
+            "time": "0000",
+            "temp": "6",
+            "windSpeed": "5.2",
+            "windDirection": "17",
+            "rainProbability": "0",
+            "sky": "1",
+            "precipitationType": "0",
+            "rainAmount": "0"
+          },
+          {
+            "time": "0300",
+            "temp": "5",
             "windSpeed": "2",
             "windDirection": "18",
-            "rainProbability": "30",
-            "sky": "4",
+            "rainProbability": "10",
+            "sky": "1",
+            "precipitationType": "0",
+            "rainAmount": "0"
+          },
+          {
+            "time": "0600",
+            "temp": "5",
+            "windSpeed": "2",
+            "windDirection": "28",
+            "rainProbability": "10",
+            "sky": "1",
+            "precipitationType": "0",
+            "rainAmount": "0"
+          },
+          {
+            "time": "0900",
+            "temp": "7",
+            "windSpeed": "2",
+            "windDirection": "31",
+            "rainProbability": "10",
+            "sky": "3",
+            "precipitationType": "0",
+            "rainAmount": "0"
+          },
+          {
+            "time": "1200",
+            "temp": "8",
+            "windSpeed": "2",
+            "windDirection": "32",
+            "rainProbability": "0",
+            "sky": "1",
+            "precipitationType": "0",
+            "rainAmount": "0"
+          },
+          {
+            "time": "1500",
+            "temp": "9",
+            "windSpeed": "1",
+            "windDirection": "13",
+            "rainProbability": "10",
+            "sky": "1",
+            "precipitationType": "0",
+            "rainAmount": "0"
+          },
+          {
+            "time": "1800",
+            "temp": "7",
+            "windSpeed": "1",
+            "windDirection": "13",
+            "rainProbability": "20",
+            "sky": "3",
+            "precipitationType": "0",
+            "rainAmount": "0"
+          },
+          {
+            "time": "2100",
+            "temp": "7",
+            "windSpeed": "1",
+            "windDirection": "31",
+            "rainProbability": "10",
+            "sky": "1",
             "precipitationType": "0",
             "rainAmount": null
           }
@@ -361,19 +381,19 @@
     ]
   },
   "midTerm": {
-    "issuedAt": "202612171800",
+    "issuedAt": "202612181800",
     "region": "제주도",
     "days": [
       {
-        "date": "2026-12-22",
+        "date": "2026-12-23",
         "offset": 5,
         "minTemp": 5,
-        "maxTemp": 9,
+        "maxTemp": 11,
         "am": {
           "weather": "구름많음",
           "rainProbability": 10,
           "waveMin": 0.5,
-          "waveMax": 2.5
+          "waveMax": 0.5
         },
         "pm": {
           "weather": "맑음",
@@ -383,77 +403,77 @@
         }
       },
       {
-        "date": "2026-12-23",
-        "offset": 6,
-        "minTemp": 5,
-        "maxTemp": 11,
-        "am": {
-          "weather": "구름많음",
-          "rainProbability": 10,
-          "waveMin": 0.5,
-          "waveMax": 0.5
-        },
-        "pm": {
-          "weather": "구름많음",
-          "rainProbability": 10,
-          "waveMin": 0.5,
-          "waveMax": 0.5
-        }
-      },
-      {
         "date": "2026-12-24",
-        "offset": 7,
+        "offset": 6,
         "minTemp": 7,
-        "maxTemp": 13,
+        "maxTemp": 12,
         "am": {
+          "weather": "맑음",
+          "rainProbability": 10,
+          "waveMin": 0.5,
+          "waveMax": 1.0
+        },
+        "pm": {
           "weather": "구름많음",
           "rainProbability": 10,
           "waveMin": 0.5,
           "waveMax": 0.5
-        },
-        "pm": {
-          "weather": "구름많음",
-          "rainProbability": 30,
-          "waveMin": 0.5,
-          "waveMax": 1.5
         }
       },
       {
         "date": "2026-12-25",
-        "offset": 8,
-        "minTemp": 8,
-        "maxTemp": 11,
+        "offset": 7,
+        "minTemp": 7,
+        "maxTemp": 10,
         "am": {
           "weather": "구름많음",
           "rainProbability": 30,
           "waveMin": 0.5,
-          "waveMax": 5.0
+          "waveMax": 3.5
         },
-        "pm": null
-      },
-      {
-        "date": "2026-12-26",
-        "offset": 9,
-        "minTemp": 6,
-        "maxTemp": 8,
-        "am": {
+        "pm": {
           "weather": "구름많음",
           "rainProbability": 30,
           "waveMin": 2.5,
           "waveMax": 5.0
-        },
-        "pm": null
+        }
       },
       {
-        "date": "2026-12-27",
-        "offset": 10,
+        "date": "2026-12-26",
+        "offset": 8,
         "minTemp": 4,
         "maxTemp": 7,
         "am": {
           "weather": "구름많음",
           "rainProbability": 30,
-          "waveMin": 1.0,
+          "waveMin": 2.0,
+          "waveMax": 5.5
+        },
+        "pm": null
+      },
+      {
+        "date": "2026-12-27",
+        "offset": 9,
+        "minTemp": 4,
+        "maxTemp": 6,
+        "am": {
+          "weather": "구름많음",
+          "rainProbability": 30,
+          "waveMin": 1.5,
           "waveMax": 3.5
+        },
+        "pm": null
+      },
+      {
+        "date": "2026-12-28",
+        "offset": 10,
+        "minTemp": 4,
+        "maxTemp": 8,
+        "am": {
+          "weather": "구름많음",
+          "rainProbability": 30,
+          "waveMin": 1.0,
+          "waveMax": 3.0
         },
         "pm": null
       }
