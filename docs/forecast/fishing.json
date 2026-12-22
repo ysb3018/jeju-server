@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T14:32:18+09:00",
+  "updatedAt": "2026-12-22T22:28:56+09:00",
   "places": {
     "서귀포": {
       "gubun": "갯바위",
@@ -2650,8 +2650,8 @@
           "tide": "중조기",
           "waveMin": 0.4,
           "waveMax": 0.4,
-          "waterMin": 15.2,
-          "waterMax": 15.2,
+          "waterMin": 15.1,
+          "waterMax": 15.1,
           "windMin": 1.4,
           "windMax": 3.3,
           "currentMax": 0.6
@@ -2664,8 +2664,8 @@
           "tide": "중조기",
           "waveMin": 0.4,
           "waveMax": 0.4,
-          "waterMin": 15.2,
-          "waterMax": 15.2,
+          "waterMin": 15.1,
+          "waterMax": 15.1,
           "windMin": 1.4,
           "windMax": 3.3,
           "currentMax": 0.6
@@ -2678,8 +2678,8 @@
           "tide": "중조기",
           "waveMin": 0.4,
           "waveMax": 0.4,
-          "waterMin": 15.2,
-          "waterMax": 15.2,
+          "waterMin": 15.1,
+          "waterMax": 15.1,
           "windMin": 1.4,
           "windMax": 3.3,
           "currentMax": 0.6
@@ -2692,8 +2692,8 @@
           "tide": "중조기",
           "waveMin": 0.4,
           "waveMax": 0.4,
-          "waterMin": 15.2,
-          "waterMax": 15.2,
+          "waterMin": 15.1,
+          "waterMax": 15.1,
           "windMin": 1.4,
           "windMax": 3.3,
           "currentMax": 0.6
@@ -2706,8 +2706,8 @@
           "tide": "중조기",
           "waveMin": 0.4,
           "waveMax": 0.4,
-          "waterMin": 15.2,
-          "waterMax": 15.2,
+          "waterMin": 15.1,
+          "waterMax": 15.1,
           "windMin": 1.4,
           "windMax": 3.3,
           "currentMax": 0.6
@@ -2720,8 +2720,8 @@
           "tide": "중조기",
           "waveMin": 0.4,
           "waveMax": 0.4,
-          "waterMin": 15.2,
-          "waterMax": 15.2,
+          "waterMin": 15.1,
+          "waterMax": 15.1,
           "windMin": 1.4,
           "windMax": 3.3,
           "currentMax": 0.6
@@ -2734,8 +2734,8 @@
           "tide": "중조기",
           "waveMin": 0.4,
           "waveMax": 0.4,
-          "waterMin": 15.2,
-          "waterMax": 15.2,
+          "waterMin": 15.1,
+          "waterMax": 15.1,
           "windMin": 1.4,
           "windMax": 3.3,
           "currentMax": 0.6
