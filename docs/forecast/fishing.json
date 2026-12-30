@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T11:25:33+09:00",
+  "updatedAt": "2026-12-30T19:17:12+09:00",
   "places": {
     "서귀포": {
       "gubun": "갯바위",
@@ -231,7 +231,7 @@
         {
           "date": "2027-01-01",
           "noon": "오전",
-          "index": "보통",
+          "index": "매우나쁨",
           "species": "기타어종",
           "tide": "소조기",
           "waveMin": 0.4,
@@ -245,7 +245,7 @@
         {
           "date": "2027-01-01",
           "noon": "오전",
-          "index": "보통",
+          "index": "매우나쁨",
           "species": "돌돔",
           "tide": "소조기",
           "waveMin": 0.4,
@@ -259,7 +259,7 @@
         {
           "date": "2027-01-01",
           "noon": "오전",
-          "index": "보통",
+          "index": "매우나쁨",
           "species": "벵에돔",
           "tide": "소조기",
           "waveMin": 0.4,
@@ -273,7 +273,7 @@
         {
           "date": "2027-01-01",
           "noon": "오전",
-          "index": "보통",
+          "index": "매우나쁨",
           "species": "참돔",
           "tide": "소조기",
           "waveMin": 0.4,
@@ -287,7 +287,7 @@
         {
           "date": "2027-01-01",
           "noon": "오후",
-          "index": "보통",
+          "index": "매우나쁨",
           "species": "기타어종",
           "tide": "소조기",
           "waveMin": 0.3,
@@ -301,7 +301,7 @@
         {
           "date": "2027-01-01",
           "noon": "오후",
-          "index": "보통",
+          "index": "매우나쁨",
           "species": "돌돔",
           "tide": "소조기",
           "waveMin": 0.3,
@@ -315,7 +315,7 @@
         {
           "date": "2027-01-01",
           "noon": "오후",
-          "index": "좋음",
+          "index": "매우나쁨",
           "species": "벵에돔",
           "tide": "소조기",
           "waveMin": 0.3,
@@ -329,7 +329,7 @@
         {
           "date": "2027-01-01",
           "noon": "오후",
-          "index": "좋음",
+          "index": "매우나쁨",
           "species": "참돔",
           "tide": "소조기",
           "waveMin": 0.3,
@@ -740,7 +740,7 @@
         {
           "date": "2026-12-31",
           "noon": "오후",
-          "index": "보통",
+          "index": "매우나쁨",
           "species": "기타어종",
           "tide": "소조기",
           "waveMin": 0.1,
@@ -754,7 +754,7 @@
         {
           "date": "2026-12-31",
           "noon": "오후",
-          "index": "나쁨",
+          "index": "매우나쁨",
           "species": "돌돔",
           "tide": "소조기",
           "waveMin": 0.1,
@@ -768,7 +768,7 @@
         {
           "date": "2026-12-31",
           "noon": "오후",
-          "index": "나쁨",
+          "index": "매우나쁨",
           "species": "벵에돔",
           "tide": "소조기",
           "waveMin": 0.1,
@@ -782,7 +782,7 @@
         {
           "date": "2026-12-31",
           "noon": "오후",
-          "index": "나쁨",
+          "index": "매우나쁨",
           "species": "참돔",
           "tide": "소조기",
           "waveMin": 0.1,
@@ -1389,7 +1389,7 @@
         {
           "date": "2026-12-31",
           "noon": "오후",
-          "index": "나쁨",
+          "index": "매우나쁨",
           "species": "기타어종",
           "tide": "소조기",
           "waveMin": 0.2,
@@ -1403,7 +1403,7 @@
         {
           "date": "2026-12-31",
           "noon": "오후",
-          "index": "나쁨",
+          "index": "매우나쁨",
           "species": "농어",
           "tide": "소조기",
           "waveMin": 0.2,
@@ -1431,7 +1431,7 @@
         {
           "date": "2026-12-31",
           "noon": "오후",
-          "index": "나쁨",
+          "index": "매우나쁨",
           "species": "벵에돔",
           "tide": "소조기",
           "waveMin": 0.2,
@@ -1445,7 +1445,7 @@
         {
           "date": "2026-12-31",
           "noon": "오후",
-          "index": "나쁨",
+          "index": "매우나쁨",
           "species": "우럭",
           "tide": "소조기",
           "waveMin": 0.2,
@@ -1459,7 +1459,7 @@
         {
           "date": "2026-12-31",
           "noon": "오후",
-          "index": "나쁨",
+          "index": "매우나쁨",
           "species": "참돔",
           "tide": "소조기",
           "waveMin": 0.2,
@@ -2150,7 +2150,7 @@
         {
           "date": "2026-12-31",
           "noon": "오후",
-          "index": "나쁨",
+          "index": "매우나쁨",
           "species": "감성돔",
           "tide": "소조기",
           "waveMin": 0.1,
@@ -2164,7 +2164,7 @@
         {
           "date": "2026-12-31",
           "noon": "오후",
-          "index": "나쁨",
+          "index": "매우나쁨",
           "species": "기타어종",
           "tide": "소조기",
           "waveMin": 0.1,
@@ -2178,7 +2178,7 @@
         {
           "date": "2026-12-31",
           "noon": "오후",
-          "index": "나쁨",
+          "index": "매우나쁨",
           "species": "돌돔",
           "tide": "소조기",
           "waveMin": 0.1,
@@ -2192,7 +2192,7 @@
         {
           "date": "2026-12-31",
           "noon": "오후",
-          "index": "나쁨",
+          "index": "매우나쁨",
           "species": "벵에돔",
           "tide": "소조기",
           "waveMin": 0.1,
@@ -2650,8 +2650,8 @@
           "tide": "중조기",
           "waveMin": 0.3,
           "waveMax": 0.3,
-          "waterMin": 15.7,
-          "waterMax": 15.7,
+          "waterMin": 15.8,
+          "waterMax": 15.8,
           "windMin": 3.3,
           "windMax": 7.3,
           "currentMax": 0.4
@@ -2664,8 +2664,8 @@
           "tide": "중조기",
           "waveMin": 0.3,
           "waveMax": 0.3,
-          "waterMin": 15.7,
-          "waterMax": 15.7,
+          "waterMin": 15.8,
+          "waterMax": 15.8,
           "windMin": 3.3,
           "windMax": 7.3,
           "currentMax": 0.4
@@ -2678,8 +2678,8 @@
           "tide": "중조기",
           "waveMin": 0.3,
           "waveMax": 0.3,
-          "waterMin": 15.7,
-          "waterMax": 15.7,
+          "waterMin": 15.8,
+          "waterMax": 15.8,
           "windMin": 3.3,
           "windMax": 7.3,
           "currentMax": 0.4
@@ -2692,8 +2692,8 @@
           "tide": "중조기",
           "waveMin": 0.3,
           "waveMax": 0.3,
-          "waterMin": 15.7,
-          "waterMax": 15.7,
+          "waterMin": 15.8,
+          "waterMax": 15.8,
           "windMin": 3.3,
           "windMax": 7.3,
           "currentMax": 0.4
@@ -2706,8 +2706,8 @@
           "tide": "중조기",
           "waveMin": 0.3,
           "waveMax": 0.3,
-          "waterMin": 15.7,
-          "waterMax": 15.7,
+          "waterMin": 15.8,
+          "waterMax": 15.8,
           "windMin": 3.3,
           "windMax": 7.3,
           "currentMax": 0.4
@@ -2720,8 +2720,8 @@
           "tide": "중조기",
           "waveMin": 0.3,
           "waveMax": 0.3,
-          "waterMin": 15.7,
-          "waterMax": 15.7,
+          "waterMin": 15.8,
+          "waterMax": 15.8,
           "windMin": 3.3,
           "windMax": 7.3,
           "currentMax": 0.4
@@ -2734,8 +2734,8 @@
           "tide": "중조기",
           "waveMin": 0.3,
           "waveMax": 0.3,
-          "waterMin": 15.7,
-          "waterMax": 15.7,
+          "waterMin": 15.8,
+          "waterMax": 15.8,
           "windMin": 3.3,
           "windMax": 7.3,
           "currentMax": 0.4
